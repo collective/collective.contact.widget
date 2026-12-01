@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Single contact field (ContactChoice): search, selection with a link to the contact, saved value.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  contactwidget.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers

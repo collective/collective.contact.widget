@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Contact list field (ContactList): several selections, unselection, display mode links.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  contactwidget.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers

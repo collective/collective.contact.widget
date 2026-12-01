@@ -1,9 +1,8 @@
 *** Settings ***
-Documentation  collective.contact.widget keywords, built on the ui_plone${PLONE_MAJOR}.robot keywords.
-...            Robot Framework 3.2 syntax (shared with the Plone 4.3 environment).
+Documentation  collective.contact.widget keywords, built on the ui_plone6.robot keywords.
 ...            Fixture: collective.contact.core test_data profile and testtype (testing.IPrefiltering).
 ...            Selectors: this package's templates (contact_input.pt, radio/checkbox_input.pt, contact_display.pt).
-Resource  ui_plone${PLONE_MAJOR}.robot
+Resource  ui_plone6.robot
 
 
 *** Variables ***

@@ -1,7 +1,7 @@
 *** Settings ***
 Documentation  Add new link of a contact widget: shown once text is typed, opens the add form (overlay / modal)
 ...            prefilled with the typed text, the created contact is selected in the widget.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  contactwidget.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers

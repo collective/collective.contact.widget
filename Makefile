@@ -65,7 +65,7 @@ robot: oneof-plone bin/buildout  ## run robot tests in headless firefox
 
 .PHONY: robot-server
 robot-server:  ## Starts robot server (layer=<layer name in testing.py>, default ACCEPTANCE)
-	# run a robot file against it with: bin/robot -v PLONE_MAJOR:$(firstword $(subst ., ,$(plone))) src/collective/contact/widget/tests/robot/test_contact_choice.robot
+	# run a robot file against it with: bin/robot src/collective/contact/widget/tests/robot/test_contact_choice.robot
 	# --no-reload: the reload watchdog restarts the server when a template is read
 	env ZSERVER_HOST=localhost ZSERVER_PORT=$(or $(ZSERVER_PORT),55011) bin/robot-server --no-reload -v collective.contact.widget.testing.$(or $(layer),ACCEPTANCE)
 
